@@ -63,7 +63,7 @@ for (const dir of ['src', 'c4d-plugin']) walk(dir);
   const buf = fs.readFileSync(path.join(root, 'changelog.json'));
   files.push({ path: 'changelog.json', size: buf.length, sha256: crypto.createHash('sha256').update(buf).digest('hex') });
 }
-const release = { version, minShell: pkg.minShell, date: changelog[0].date || null, notes: changelog[0].changes, download: (pkg.updates && pkg.updates.installer) || null, files };
+const release = { version, minShell: pkg.minShell, date: changelog[0].date || null, notes: changelog[0].changes, download: require('./src/updater').INSTALLER_URL, files };
 fs.writeFileSync(path.join(root, 'release.json'), JSON.stringify(release, null, 2) + '\n');
 
 console.log(`Release ${version}: ${files.length} files, ${(files.reduce((n, f) => n + f.size, 0) / 1024).toFixed(0)} KB. Needs installer ${pkg.minShell} or newer.`);

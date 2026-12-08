@@ -157,7 +157,8 @@ To release:
 2. `npm run release` (sets the version, writes `CHANGELOG.md` and `release.json`).
 3. Commit and push.
 
-The repo address is `updates.url` in `package.json` (a raw.githubusercontent.com folder URL ending in `/main/`).
+The repo address is `REPO` in `src/updater.js`, not `package.json`: the installed `package.json` never changes,
+so only an address in the app's own code can be moved by an update.
 Updates cannot change libraries or Electron: if a change needs a new library, raise `minShell` in
 `package.json` to that version, build a new installer and send it out; older installs are told to get it.
 A downloaded update that fails to start is skipped and the installed version runs instead.

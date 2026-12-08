@@ -9,6 +9,12 @@ const path = require('path');
 const crypto = require('crypto');
 const https = require('https');
 
+// Where releases are published. Kept here rather than in package.json: the installed package.json
+// never changes, and an update must be able to move installed copies to a new address.
+const REPO = 'pachimarigundami/bedrock-obj-exporter';
+const RELEASES_URL = `https://raw.githubusercontent.com/${REPO}/main/`;
+const INSTALLER_URL = `https://github.com/${REPO}/releases/latest`;
+
 const newer = (a, b) => {
   const pa = String(a).split('.').map(Number), pb = String(b).split('.').map(Number);
   for (let i = 0; i < 3; i++) if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) > (pb[i] || 0);
@@ -68,4 +74,4 @@ async function checkForUpdate(info) {
   return { status: 'ready', version: rel.version, notes: rel.notes };
 }
 
-module.exports = { checkForUpdate, newer };
+module.exports = { checkForUpdate, newer, RELEASES_URL, INSTALLER_URL };

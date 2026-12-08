@@ -1,12 +1,11 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "minShell": "1.0.0",
-  "date": "2026-10-30",
+  "date": "2026-12-08",
   "notes": [
-    "Grass, leaves and water colours now fade across biome borders like in game.",
-    "Fixed biome colours for dappled forest, sulfur caves, swamps, dark forests and add-on biomes."
+    "Updates now come from the new GitHub address (the account was renamed)."
   ],
-  "download": "https://github.com/liambevin2000/bedrock-obj-exporter/releases/latest",
+  "download": "https://github.com/pachimarigundami/bedrock-obj-exporter/releases/latest",
   "files": [
     {
       "path": "src/core/biomes.js",
@@ -190,8 +189,8 @@
     },
     {
       "path": "src/main.js",
-      "size": 11162,
-      "sha256": "ed04bbde21f93574094c49e1a11a83460b2c255b35f10a6840bb3e96cb748b3a"
+      "size": 11118,
+      "sha256": "c54b5b6d15cc1b69184a0b38ee90a02fc1280f73c75ab0a41660a8f066c472f5"
     },
     {
       "path": "src/preload.js",
@@ -230,8 +229,8 @@
     },
     {
       "path": "src/updater.js",
-      "size": 4320,
-      "sha256": "36cc527d673feac1a5500edd17cfb8becef88a150645120318c85dbb59cd11e4"
+      "size": 4731,
+      "sha256": "d38925bc811fe8aa5260ad8d5a2720503d87cf88cb19b6f94719fdbbc5c7ea51"
     },
     {
       "path": "src/worker.js",
@@ -245,8 +244,8 @@
     },
     {
       "path": "changelog.json",
-      "size": 1705,
-      "sha256": "511ee44ead58482f3ab8b358fce1739aff3bcdc59e0cd2d3c0ea3cda2d4dc4ab"
+      "size": 1867,
+      "sha256": "4fdf97106d6c59f29c18e938e7ecc2b94b8c3067d12a0df31ca215ff15e1fe1e"
     }
   ]
 }

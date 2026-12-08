@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.1.2",
+    "date": "2026-12-08",
+    "changes": [
+      "Updates now come from the new GitHub address (the account was renamed)."
+    ]
+  },
+  {
     "version": "1.1.1",
     "date": "2026-10-30",
     "changes": [

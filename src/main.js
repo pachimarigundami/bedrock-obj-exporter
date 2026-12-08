@@ -210,9 +210,9 @@ const runningVersion = (() => {
 let updateState = { status: 'off' };
 
 async function checkUpdates() {
-  const baseUrl = process.env.BOE_UPDATE_URL || (shellPackage.updates && shellPackage.updates.url) || '';
-  if (!baseUrl || (!app.isPackaged && !process.env.BOE_UPDATES)) return;
-  const { checkForUpdate } = require('./updater');
+  if (!app.isPackaged && !process.env.BOE_UPDATES) return;
+  const { checkForUpdate, RELEASES_URL } = require('./updater');
+  const baseUrl = process.env.BOE_UPDATE_URL || RELEASES_URL;
   updateState = await checkForUpdate({ baseUrl, userData: app.getPath('userData'), running: runningVersion, shell: shellPackage.version || '0.0.0', root: boot.root });
   if (process.argv.includes('--log')) console.log('[update]', JSON.stringify(updateState));
   if (win && !win.isDestroyed()) win.webContents.send('update-state', updateState);

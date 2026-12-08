@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2026-12-08
+
+- Updates now come from the new GitHub address (the account was renamed).
+
 ## 1.1.1 - 2026-10-30
 
 - Grass, leaves and water colours now fade across biome borders like in game.
